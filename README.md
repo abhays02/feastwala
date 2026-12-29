@@ -1,12 +1,12 @@
 "Feastwala Open-Source Food Subscription Portal"
 ```markdown
-# Feastwala 🍴
+# Feastwala
 
 Welcome to the *Feastwala* repository! Feastwala is a web-based platform designed for food enthusiasts to explore and order their favorite cuisines. The website is live at [feastwala.com](https://feastwala.com).
 
 ---
 
-## 🚀 Features
+## Features
 
 - **Browse Menus**: Explore a wide variety of food options.
 - **Order Online**: Place orders quickly and easily.
@@ -15,7 +15,7 @@ Welcome to the *Feastwala* repository! Feastwala is a web-based platform designe
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 Feastwala is built using:
 
@@ -26,13 +26,13 @@ Feastwala is built using:
 
 ---
 
-## 🌐 Live Website
+## Live Website
 
 The website is live and can be accessed here: [feastwala.com](https://feastwala.com)
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```
 /public         # Static assets like images, CSS, and JS
@@ -44,7 +44,7 @@ The website is live and can be accessed here: [feastwala.com](https://feastwala.
 
 ---
 
-## 🔧 How to Run Locally
+## How to Run Locally
 
 Follow these steps to run the project locally:
 
@@ -71,7 +71,7 @@ Follow these steps to run the project locally:
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 We welcome contributions! If you'd like to contribute:
 
@@ -83,13 +83,13 @@ We welcome contributions! If you'd like to contribute:
 
 ---
 
-## 📄 License
+## License
 
 This project is licensed under the MIT License.
 
 ---
 
-## 💬 Contact
+## Contact
 
 For any inquiries or feedback, feel free to reach out:
 
